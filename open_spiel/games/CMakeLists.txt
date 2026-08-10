@@ -66,6 +66,8 @@ set(GAME_SOURCES
   crazyhouse/crazyhouse_common.h
   cribbage/cribbage.cc
   cribbage/cribbage.h
+  cribbage_deal/cribbage_deal.cc
+  cribbage_deal/cribbage_deal.h
   crossword/crossword.cc
   crossword/crossword.h
   crossword/crossword_default_puzzle.h
@@ -453,6 +455,10 @@ add_test(crazy_eights_test crazy_eights_test)
 add_executable(cribbage_test cribbage/cribbage_test.cc ${OPEN_SPIEL_OBJECTS}
                $<TARGET_OBJECTS:tests>)
 add_test(cribbage_test cribbage_test)
+
+add_executable(cribbage_deal_test cribbage_deal/cribbage_deal_test.cc ${OPEN_SPIEL_OBJECTS}
+               $<TARGET_OBJECTS:tests>)
+add_test(cribbage_deal_test cribbage_deal_test)
 
 add_executable(crossword_test crossword/crossword_test.cc ${OPEN_SPIEL_OBJECTS}
                $<TARGET_OBJECTS:tests>)
