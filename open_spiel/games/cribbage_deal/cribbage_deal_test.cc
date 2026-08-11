@@ -348,10 +348,10 @@ void BasicCribbageDealTests() {
 int main(int argc, char** argv) {
   open_spiel::cribbage_deal::CardToStringTest();
   open_spiel::cribbage_deal::BasicLoadTest();
-  open_spiel::cribbage_deal::BasicCribbage_DealTests();
+  open_spiel::cribbage_deal::BasicCribbageDealTests();
   open_spiel::cribbage_deal::BasicOneTurnPlaythrough();
   open_spiel::cribbage_deal::HandScoringTests();
   open_spiel::cribbage_deal::WikipediaExampleTwoPlayers();
   open_spiel::cribbage_deal::WikipediaExampleThreePlayers();
-  open_spiel::cribbage_deal::BasicCribbage_DealTests();
+  open_spiel::cribbage_deal::BasicCribbageDealTests();
 }
